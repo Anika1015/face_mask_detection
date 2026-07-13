@@ -1,0 +1,27 @@
+Python Libraries Used:
+
+os
+
+shutil
+
+random
+
+matplotlib.pyplot
+
+Deep Learning & Image Processing:
+
+tensorflow
+
+tensorflow.keras
+
+tensorflow.keras.preprocessing.image
+
+tensorflow.keras.layers
+
+tensorflow.keras.models
+
+tensorflow.keras.callbacks
+
+Data Augmentation
+
+ImageDataGenerator (from TensorFlow Keras)
