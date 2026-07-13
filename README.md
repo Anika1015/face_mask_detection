@@ -48,8 +48,4 @@ The project uses a **Masked and Unmasked Face Dataset** containing two classes:
 
 The **MobileNetV2** model achieved better accuracy and generalization than the custom CNN. The project successfully classifies masked and unmasked faces from images and webcam input.
 
-## Author
 
-**Anika Tahasin**  
-Department of Computer Science and Engineering  
-Premier University
